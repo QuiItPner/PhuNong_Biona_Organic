@@ -791,4 +791,31 @@
 	}
 	loadSliderImages();
 
+	// Trang tải xong thì tải sẵn ảnh chai, để cuộn tới là có ngay
+	$(window).on('load', function () {
+		document.querySelectorAll('.features-img img, .features-products-thumb img, .formula-img img').forEach(function (img) {
+			img.loading = 'eager';
+		});
+	});
+
+	// Điện thoại: nút lên đầu trang chỉ hiện khi cuộn ngược lên, tự ẩn sau 2,5 giây
+	(function () {
+		var btn = document.querySelector('.scroll-top');
+		if (!btn) return;
+		var lastY = window.pageYOffset;
+		var hideTimer = null;
+		window.addEventListener('scroll', function () {
+			var y = window.pageYOffset;
+			if (Math.abs(y - lastY) < 8) return;
+			clearTimeout(hideTimer);
+			if (y < lastY) {
+				btn.classList.add('scrolling-up');
+				hideTimer = setTimeout(function () { btn.classList.remove('scrolling-up'); }, 2500);
+			} else {
+				btn.classList.remove('scrolling-up');
+			}
+			lastY = y;
+		}, { passive: true });
+	})();
+
 })(jQuery);

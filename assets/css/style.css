@@ -80,7 +80,7 @@ img {
 img,
 .img {
 	max-width: 100%;
-	transition: all 0.3s ease-out 0s;
+	transition: transform 0.3s ease-out, opacity 0.3s ease-out, filter 0.3s ease-out;
 }
 .f-left {
 	float: left
