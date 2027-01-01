@@ -1757,4 +1757,307 @@
 
 }
 
+/*=============================
+	Tinh chỉnh giao diện điện thoại
+===============================*/
+@media (max-width: 767.98px) {
+	.main-area .container,
+	.footer-area .container {
+		padding-left: 20px;
+		padding-right: 20px;
+	}
 
+	/* Banner */
+	.banner-area {
+		padding: 32px 0 20px;
+		overflow: hidden;
+	}
+	.banner-content {
+		margin: 0;
+	}
+	.banner-content .banner-caption {
+		width: 62vw;
+		max-width: 300px;
+		margin: 0 auto 14px;
+	}
+	.banner-content .title {
+		font-size: clamp(20px, 6.7vw, 44px);
+		line-height: 1.2;
+		margin: 0;
+		white-space: nowrap;
+	}
+	.banner-images .main-img {
+		width: 100%;
+		max-width: 460px;
+		margin: 6px auto -4%;
+	}
+	.banner-shape.one,
+	.banner-shape.two {
+		width: 84px;
+		top: auto;
+		bottom: min(72vw, 330px);
+		opacity: 1;
+	}
+	.banner-shape.one {
+		left: 10px;
+	}
+	.banner-shape.two {
+		right: 10px;
+	}
+
+	/* Logo đối tác */
+	.brand-area {
+		padding: 48px 0;
+	}
+	.brand-logo-wrapper {
+		height: 64px;
+		margin-bottom: 18px;
+	}
+	.brand-rotating-logo {
+		width: 64px;
+		height: 64px;
+	}
+	.brand-title.mb-50 {
+		margin-bottom: 24px;
+	}
+	.brand-title .title {
+		display: block;
+		padding: 0;
+		font-size: 15px !important;
+		line-height: 1.65;
+	}
+	.brand-title .title br {
+		display: none;
+	}
+
+	/* Đặc điểm nổi bật */
+	.features-bg {
+		padding: 32px 0 44px;
+		margin: 0;
+	}
+	.features-img {
+		max-width: 100%;
+		margin: 0 0 28px;
+	}
+	.features-img > img {
+		width: 340px;
+		margin: -14px auto -18px;
+	}
+	.features-items-wrap .row .features-item,
+	.features-items-wrap .row > :last-child .features-item {
+		display: flex;
+		align-items: center;
+		gap: 16px;
+		margin: 0 0 12px !important;
+		padding: 16px;
+		text-align: left;
+		background: rgba(8, 40, 22, .72);
+		border-color: rgba(255, 255, 255, .16);
+		-webkit-backdrop-filter: none;
+		backdrop-filter: none;
+	}
+	.features-icon {
+		flex: 0 0 44px;
+		justify-content: center;
+		margin: 0;
+		font-size: 30px;
+		color: #5fd38d;
+	}
+	.features-content .title {
+		margin: 0;
+		font-size: 16px;
+		line-height: 1.5;
+		letter-spacing: 0;
+		text-transform: none;
+		text-shadow: none;
+	}
+
+	/* Sản phẩm theo cây trồng: ảnh tròn nằm sau chai, không đè lên chữ */
+	.features-products {
+		padding: 48px 0;
+	}
+	.features-products .fp-circle {
+		display: none;
+	}
+	.features-products-wrap {
+		margin-bottom: 52px;
+	}
+	.features-products-wrap .features-products-thumb,
+	.features-products-wrap:nth-child(2n) .features-products-thumb,
+	.features-products-wrap:nth-child(3n+3) .features-products-thumb {
+		max-width: none;
+		margin: 0 0 24px;
+		z-index: 0;
+	}
+	.features-products-wrap .features-products-thumb::before,
+	.features-products-wrap:nth-child(2n) .features-products-thumb::before {
+		left: 50%;
+		top: 50%;
+		width: min(80vw, 320px);
+		height: min(80vw, 320px);
+		transform: translate(-50%, -50%);
+		border-radius: 50%;
+		background: url('../img/opt/rice-mobile.webp') center / cover no-repeat;
+	}
+	.features-products-wrap:nth-child(2) .features-products-thumb::before {
+		background-image: url('../img/opt/cayRauMau-mobile.webp');
+	}
+	.features-products-wrap:nth-child(3) .features-products-thumb::before {
+		background-image: url('../img/opt/cayAnTrai-mobile.webp');
+	}
+	.features-products-thumb .main-img img {
+		width: auto;
+		height: min(92vw, 370px);
+	}
+	.features-products-thumb .main-img::after {
+		width: 150px;
+		height: 26px;
+		bottom: 4px;
+		filter: blur(16px);
+	}
+	.features-product-content .title {
+		font-size: 32px;
+	}
+	.features-product-content .title::after {
+		height: 0;
+		margin: 0 auto 10px;
+	}
+	.features-product-quantity {
+		font-size: 22px;
+		margin-bottom: 10px;
+	}
+	.features-product-content p {
+		margin-bottom: 0;
+		font-size: 16px !important;
+		font-weight: 500 !important;
+		line-height: 1.65;
+	}
+	.features-product-bottom {
+		margin-top: 18px;
+	}
+	.features-product-bottom > * {
+		margin: 0;
+	}
+
+	/* Sản phẩm liên quan */
+	.home-shop-area {
+		padding-bottom: 48px;
+	}
+	.shop-title {
+		margin-bottom: 20px !important;
+	}
+	.shop-title h2 {
+		font-size: 25px !important;
+	}
+	.home-shop-item {
+		margin-bottom: 30px;
+		padding: 0 20px 28px;
+	}
+	.shop-content-bottom {
+		margin-top: 20px;
+	}
+	.shop-content-bottom .btn {
+		margin-left: 0;
+	}
+
+	/* Video */
+	.video-bg {
+		min-height: 260px;
+	}
+	.video-logo-spin,
+	.video-ripple {
+		width: 104px;
+	}
+	.video-ripple {
+		height: 104px;
+	}
+	.video-btn a {
+		width: 104px;
+		height: 104px;
+	}
+
+	/* Hướng dẫn sử dụng */
+	.formula-bg {
+		padding: 32px 0 48px;
+	}
+	.formula-img {
+		max-width: 100%;
+		margin: 0 0 20px;
+		text-align: center;
+	}
+	.formula-img img {
+		width: 320px;
+		margin: -10px auto -16px;
+	}
+	.formula-content .section-title.mb-50 {
+		margin-bottom: 20px;
+	}
+	.formula-content .section-title .title {
+		font-size: 28px;
+		text-align: center;
+	}
+	.formula-list {
+		margin-bottom: 28px;
+	}
+	.formula-list li {
+		margin-bottom: 14px;
+		font-size: 16px;
+		letter-spacing: 0;
+	}
+	.formula-list li::before {
+		flex: 0 0 8px;
+		width: 8px;
+		height: 8px;
+		margin: 8px 12px 0 0;
+		border-radius: 50%;
+		background: var(--tg-primary-color);
+	}
+	.formula-content {
+		text-align: center;
+	}
+	.formula-list {
+		text-align: left;
+	}
+
+	/* Thư viện ảnh */
+	.photo-slideshow-area .slick-prev {
+		left: 10px;
+	}
+	.photo-slideshow-area .slick-next {
+		right: 10px;
+	}
+
+	/* Chân trang: hai cột liên kết nằm cạnh nhau */
+	.footer-area .footer-top-wrap {
+		padding: 44px 0 16px;
+	}
+	.footer-area .footer-widget {
+		margin-bottom: 30px;
+	}
+	.footer-area .footer-widget .footer-text {
+		width: 100%;
+	}
+	.footer-area .footer-widgets-wrap .row > :nth-child(2),
+	.footer-area .footer-widgets-wrap .row > :nth-child(3) {
+		width: 50%;
+	}
+}
+
+/* Máy tính bảng: drone không đè lên logo và tiêu đề */
+@media (min-width: 768px) and (max-width: 991.98px) {
+	.banner-content .title {
+		font-size: 50px;
+		white-space: nowrap;
+	}
+	.banner-shape.one,
+	.banner-shape.two {
+		width: 130px;
+		top: 50px;
+	}
+	.banner-shape.one {
+		left: 10px;
+	}
+	.banner-shape.two {
+		right: 10px;
+	}
+}

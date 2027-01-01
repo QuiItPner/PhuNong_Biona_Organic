@@ -1257,11 +1257,16 @@ body.search-visible {
 	background-image: url('../img/opt/bg_tong.webp');
 	background-size: cover;
 	background-position: center;
-	background-attachment: fixed;
+}
+/* iOS không hỗ trợ nền fixed (ảnh bị phóng to, mờ) nên chỉ bật trên máy tính */
+@media (min-width: 992px) and (hover: hover) and (pointer: fine) {
+	.banner-area {
+		background-attachment: fixed;
+	}
 }
 @media (max-width: 767.98px) {
 	.banner-area {
-		background-image: url('../img/opt/bg_tong-m.webp');
+		background-image: url('../img/opt/bg_tong-mobile.webp');
 	}
 }
 .banner-content .banner-caption {

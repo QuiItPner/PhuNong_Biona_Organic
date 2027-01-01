@@ -770,4 +770,25 @@
 	}
 	featuresImgBtnReveal();
 
+	// Khi cuộn gần tới slider thì tải hết ảnh bên trong (kể cả slide đang nằm ngoài màn hình)
+	function loadSliderImages() {
+		var sliders = document.querySelectorAll('.brand-active, .home-shop-active, .photo-slideshow-active');
+		function load(slider) {
+			slider.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
+		}
+		if (!('IntersectionObserver' in window)) {
+			sliders.forEach(load);
+			return;
+		}
+		var observer = new IntersectionObserver(function (entries) {
+			entries.forEach(function (entry) {
+				if (!entry.isIntersecting) return;
+				observer.unobserve(entry.target);
+				load(entry.target);
+			});
+		}, { rootMargin: '1000px 0px' });
+		sliders.forEach(function (slider) { observer.observe(slider); });
+	}
+	loadSliderImages();
+
 })(jQuery);
