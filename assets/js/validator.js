@@ -17,7 +17,6 @@
            $el.is('[type="radio"]')    ? !!$('[name="' + $el.attr('name') + '"]:checked').length :
                                          $el.val()
   }
-
   var Validator = function (element, options) {
     this.options    = options
     this.validators = $.extend({}, Validator.VALIDATORS, options.custom)
@@ -46,7 +45,6 @@
     this.$element.attr('novalidate', true) // disable automatic native validation
     this.toggleSubmit()
   }
-
   Validator.VERSION = '0.11.5'
 
   Validator.INPUT_SELECTOR = ':input:not([type="hidden"], [type="submit"], [type="reset"], button)'
